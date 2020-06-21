@@ -5,6 +5,7 @@
     * Modern: Buildings (not cars/people) as they appeared on June 30, 2020 (enables "time travel" in app)
 * Region covered: Market Street from 8th Street to the Ferry Building.  Side streets where visible.
 * Buildings, animated vehicles, people,  birds, sound effects included
+* Real-time clock triggers events at historically accurate moments (e.g. earthquake at 5:12:27am PST)
 * Unity 2020-based project using Blender 2.8-based models
     * Open-source Github-based project
     * All buildings and objects submitted as Unity prefabs (with embedded GPS and time-frame data)
